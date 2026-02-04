@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>建國初期政策：歷史深度探索</title>
+    <style>
+        :root {
+            --紙張色: #f4f1de;
+            --墨紅色: #9d0208;
+            --古銅色: #b8860b;
+            --深文字: #333;
+            --按鈕色: #6a040f;
+            --大字報黃: #fff9e6;
+        }
+
+        body {
+            background-color: var(--紙張色);
+            color: var(--深文字);
+            font-family: "PingFang TC", "微軟正黑體", sans-serif;
+            margin: 0;
+            line-height: 1.7;
+        }
+
+        .進度條容器 {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            height: 8px;
+            background: #e0e0e0;
+            z-index: 1000;
+        }
+        #進度條 {
+            height: 100%;
+            background: var(--墨紅色);
+            width: 0%;
+            transition: 0.5s ease;
+        }
+
+        .主容器 {
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 50px 20px;
+        }
+
+        .單元卡片 {
+            background: #fff;
+            border-radius: 12px;
+            padding: 35px;
+            margin-bottom: 50px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            border-top: 6px solid var(--墨紅色);
+        }
+
+        .數據展示 {
+            display: flex;
+            gap: 15px;
+            margin: 20px 0;
+            flex-wrap: wrap;
+        }
+
+        .數據項 {
+            flex: 1;
+            background: #fdfaf0;
+            padding: 15px;
+            border: 1px solid #eee;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .巨型數字 {
+            display: block;
+            font-size: 2.2rem;
+            color: var(--墨紅色);
+            font-weight: bold;
+        }
+
+        .思考框 {
+            background: #fff5f5;
+            padding: 20px;
+            border-left: 5px solid var(--古銅色);
+            margin: 20px 0;
+        }
+
+        .互動按鈕 {
+            background: var(--按鈕色);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 1rem;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 10px 0;
+            transition: 0.3s;
+        }
+
+        .隱藏內容 {
+            display: none;
+            padding: 15px;
+            border-top: 1px dashed #ccc;
+            margin-top: 15px;
+            animation: fadeIn 0.5s;
+        }
+
+        .人物心聲 {
+            background: #f0f0f0;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 10px 0;
+            font-style: italic;
+            border-left: 4px solid #999;
+        }
+
+        .大字報內容 {
+            background: var(--大字報黃);
+            padding: 20px;
+            border: 2px solid var(--古銅色);
+            font-weight: bold;
+            box-shadow: 3px 3px 0px rgba(0,0,0,0.1);
+            margin: 15px 0;
+        }
+
+        .重點標籤 {
+            background: var(--古銅色);
+            color: white;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            margin-right: 5px;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="進度條容器"><div id="進度條"></div></div>
+
+<div class="主容器">
+    <header style="text-align:center; margin-bottom:60px;">
+        <h1 style="color: var(--墨紅色);">中華人民共和國建國初期政策</h1>
+        <p>—— 任務：解構政策邏輯，傾聽歷史聲音 ——</p>
+    </header>
+
+    <div class="單元卡片">
+        <h2 style="color:var(--墨紅色);">第一章：開國的危急時刻</h2>
+        <p>請分析 1949 年底這兩組震撼的數據：</p>
+        
+        <div class="數據展示">
+            <div class="數據項">
+                <span>物價漲幅 (1949)</span>
+                <span class="巨型數字">7,000,000倍</span>
+            </div>
+            <div class="數據項">
+                <span>國民黨殘餘武裝</span>
+                <span class="巨型數字">2,000,000人</span>
+            </div>
+        </div>
+
+        <div class="思考框">
+            <p><strong>🤔 思考：</strong> 假如你是領導者，這些數字代表什麼危機？應如何處理？</p>
+            <button class="互動按鈕" onclick="展開('c1_1', 15)">點擊分析威脅</button>
+        </div>
+
+        <div id="c1_1" class="隱藏內容">
+            <p>⚠️ <strong>分析：</strong> 惡性通膨導致<span class="重點標籤">經濟混亂</span>；殘餘勢力威脅<span class="重點標籤">政權穩定</span>。</p>
+            <button class="互動按鈕" onclick="展開('c1_2', 25)">查看實際政策</button>
+        </div>
+
+        <div id="c1_2" class="隱藏內容">
+            <p>✅ <strong>政策：</strong> 推行「銀元之戰」與「米棉之戰」穩定物價；發動「鎮壓反革命運動」肅清特務。</p>
+        </div>
+    </div>
+
+    <div class="單元卡片">
+        <h2 style="color:var(--墨紅色);">第二章：土地與農民的命運</h2>
+        <div class="數據展示">
+            <div class="數據項">
+                <span>佔人口 < 10% 的地主</span>
+                <p>佔有 <span class="巨型數字">80%</span> 土地</p>
+            </div>
+            <div class="數據項">
+                <span>佔人口 > 90% 的貧農</span>
+                <p>佔有 <span class="巨型數字">20%</span> 土地</p>
+            </div>
+        </div>
+
+        <div class="思考框">
+            <p><strong>🤔 思考：</strong> 這種分配不均會帶來什麼後果？如何爭取佔人口大多數的農民支持？</p>
+            <button class="互動按鈕" onclick="展開('c2_1', 40)">了解「土地改革」</button>
+        </div>
+
+        <div id="c2_1" class="隱藏內容">
+            <p>✅ <strong>政策：</strong> 頒佈《土地改革法》，沒收地主土地，分發給貧農。</p>
+            <p><strong>👂 聽聽當時的聲音：</strong></p>
+            <div class="人物心聲">
+                👨‍🌾 貧農：「拿到土地證那天，我跪在田裡哭，這地以後就是我的命！」
+            </div>
+            <div class="人物心聲">
+                🤵 地主：「祖產被分了，我從上等人變成了鬥爭對象，心裡冷冰冰的。」
+            </div>
+            <button class="互動按鈕" onclick="展開('c2_2', 50)">點擊分析結論</button>
+        </div>
+
+        <div id="c2_2" class="隱藏內容">
+            <p>💡 <strong>結論：</strong> 此舉讓三億農民支持政府，徹底翻轉了農村幾千年的社會結構。</p>
+        </div>
+    </div>
+
+    <div class="單元卡片">
+        <h2 style="color:var(--墨紅色);">第三章：五年計劃與三大改造</h2>
+        <div class="思考框">
+            <p><strong>🤔 處境：</strong> 1952 年中國連汽車都造不出來，西方實施封鎖。中國應優先發展什麼？如何集中散落在私人手中的資源？</p>
+            <button class="互動按鈕" onclick="展開('c3_1', 65)">選擇發展道路</button>
+        </div>
+
+        <div id="c3_1" class="隱藏內容">
+            <p>🎯 <strong>目標：</strong> 採取「蘇聯模式」，優先發展 <span class="重點標籤">重工業</span>（打下強國基礎）。</p>
+            <p>✅ <strong>手段：</strong> 推行 <span class="重點標籤">三大改造</span>（農業、手工業、私營工商業）。</p>
+            <p><strong>👂 聽聽當時的聲音：</strong></p>
+            <div class="人物心聲">
+                🏢 紗廠老闆：「政府推行『公私合營』，工廠交給國家管了。雖然不捨，但大勢所趨，我領定息（股份利潤）支持吧。」
+            </div>
+            <p>💡 <strong>結論：</strong> 中國從此確立了 <span class="重點標籤">計劃經濟體系</span>，國家全面控制資源。</p>
+        </div>
+    </div>
+
+    <div class="單元卡片">
+        <h2 style="color:var(--墨紅色);">第四章：從鳴放到反右</h2>
+        <div class="思考框">
+            <p><strong>🤔 背景：</strong> 建設有成，政府於 1957 年鼓勵大家「鳴放」提意見。你認為知識分子會說什麼？</p>
+            <button class="互動按鈕" onclick="展開('c4_1', 85)">查看真實大字報內容</button>
+        </div>
+
+        <div id="c4_1" class="隱藏內容">
+            <div class="大字報內容">
+                「黨政不分，外行領導內行，專業人士應該管專業的事！」
+            </div>
+            <div class="大字報內容">
+                「現在是黨的天下，什麼都由黨說了算，這是不是一種新的官僚特權？」
+            </div>
+            <p><strong>🤔 思考：</strong> 當批評聲音質疑到領導地位時，政府會如何反應？</p>
+            <button class="互動按鈕" onclick="展開('c4_2', 100)">了解歷史轉折</button>
+        </div>
+
+        <div id="c4_2" class="隱藏內容">
+            <p>⚠️ <strong>轉折：</strong> 官方定性為「右派進攻」，發動 <span class="重點標籤">反右運動</span>。</p>
+            <p>📌 <strong>真實紀錄：</strong> 約 55 萬人被劃為「右派」。官方稱：「這是引蛇出洞，是陽謀。」</p>
+            <p>🔴 <strong>結論：</strong> 此後知識分子不敢再直言，社會民主氣氛大減，政策失誤也難以被及時糾正。</p>
+        </div>
+    </div>
+</div>
+
+<script>
+    function 展開(id, progress) {
+        const el = document.getElementById(id);
+        el.style.display = 'block';
+        document.getElementById('進度條').style.width = progress + '%';
+        
+        setTimeout(() => {
+            el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }, 100);
+    }
+</script>
+
+</body>
+</html>
